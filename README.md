@@ -50,7 +50,7 @@ The system considers the following five stages of plant growth:
 |---|---|
 | ESP32 | Main controller |
 | Soil Moisture Sensors | Monitor soil moisture |
-| HDC3022 Sensor | Temperature and humidity monitoring |
+| DHT11 Sensor | Temperature and humidity monitoring |
 | MG996R Servo Motors | Hopper control mechanism |
 | Butterfly Valves | Flow control |
 | DC Motor | Mixing mechanism |
